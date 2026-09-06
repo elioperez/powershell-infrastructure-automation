@@ -9,8 +9,6 @@ $TargetIP = @(
 # Request credentials securely
 $Credential = Get-Credential
 
-
-
 # Collect the basic network baseline remotely
 foreach ($pc in $TargetIP){
     $Session = New-PSSession `
@@ -23,16 +21,16 @@ foreach ($pc in $TargetIP){
         -Session $Session `
         -ScriptBlock {
                 $Adapters = Get-NetAdapter 
-    $Configuration = Get-NetIPConfiguration
+                $Configuration = Get-NetIPConfiguration
 
-    [PSCustomObject]@{
-        ComputerName = $env:COMPUTERNAME
-        AdapterCount = $Adapters.count
-        ActiveAdapters = ($Adapters | Where-Object {$_.Status -eq "UP"}).count
-        IPv4Addresses = $Configuration.IPv4Address.IPAddress
-        DefaultGateways = $Configuration.IPv4DefaultGateway.NextHop
+                [PSCustomObject]@{
+                    ComputerName = $env:COMPUTERNAME
+                    AdapterCount = $Adapters.count
+                    ActiveAdapters = ($Adapters | Where-Object {$_.Status -eq "UP"}).count
+                    IPv4Addresses = $Configuration.IPv4Address.IPAddress
+                    DefaultGateways = $Configuration.IPv4DefaultGateway.NextHop
+                }
     }
-        }
         
 }
 Get-PSSession | Remove-PSSession -Verbose
