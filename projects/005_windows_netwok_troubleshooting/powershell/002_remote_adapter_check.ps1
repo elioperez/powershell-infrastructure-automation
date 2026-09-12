@@ -2,7 +2,7 @@
 
 # Define the remote Windows targets
 $TargetIP = @(
-    #"192.168.56.125"
+    "192.168.56.125"
     "192.168.56.127"
 )
 

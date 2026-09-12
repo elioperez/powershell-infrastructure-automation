@@ -1,0 +1,15 @@
+
+ComputerName    Interface Gateway  Reachable
+------------    --------- -------  ---------
+DESKTOP-49V28N2 Ethernet  10.0.2.2      True
+
+
+ComputerName    Interface Gateway     Reachable
+------------    --------- -------     ---------
+DESKTOP-QENOIO7 Ethernet  192.168.0.1      True
+
+
+ComputerName    Interface Gateway     Reachable
+------------    --------- -------     ---------
+DESKTOP-QENOIO7 Wi-Fi     192.168.0.1      True
+

@@ -1,0 +1,6 @@
+
+InterfaceAlias InterfaceIndex IPv6Address
+-------------- -------------- -----------                                                                                             
+Ethernet 2                 14 {}                                                                                                      
+Ethernet                   15 {MSFT_NetIPAddress (Name = "pn::DD@n?ADno?Dnnl:DBn55;?55;55;", CreationClassName = "", SystemCreationCl…
+
