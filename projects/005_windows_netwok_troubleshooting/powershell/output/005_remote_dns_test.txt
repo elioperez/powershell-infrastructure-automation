@@ -1,0 +1,10 @@
+
+ComputerName    TestName          IPAddress
+------------    --------          ---------
+DESKTOP-49V28N2 www.microsoft.com 10.0.2.3
+
+
+ComputerName    TestName          IPAddress
+------------    --------          ---------
+DESKTOP-QENOIO7 www.microsoft.com {192.168.0.1, 192.168.0.1}
+

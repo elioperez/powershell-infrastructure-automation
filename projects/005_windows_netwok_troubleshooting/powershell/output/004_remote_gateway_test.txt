@@ -12,4 +12,3 @@ DESKTOP-QENOIO7 Ethernet  192.168.0.1      True
 ComputerName    Interface Gateway     Reachable
 ------------    --------- -------     ---------
 DESKTOP-QENOIO7 Wi-Fi     192.168.0.1      True
-

@@ -43,6 +43,7 @@ Write-Host "========= Connecting to $pc ============" -ForegroundColor Cyan
         }
 } 
 
+# Displaying and Store information
 $Result
 $Result | 
     Format-Table -AutoSize |
