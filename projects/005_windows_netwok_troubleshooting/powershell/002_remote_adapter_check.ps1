@@ -1,4 +1,4 @@
-# REMOTE ADAPTERS CHECK
+
 
 # Define the remote Windows targets
 $TargetIP = @(
