@@ -20,9 +20,9 @@ $result = Invoke-Command `
     $adapter = Get-NetAdapter -Physical
     [pscustomobject]@{
     ComputerName = $env:COMPUTERNAME
-    Name = $adapter.Name -join " "
-    Status = $adapter.Status -join " "
-    MacAddress = $adapter.MacAddress -join " "
+    Interfaces = $adapter.Name -join " / "
+    Status = $adapter.Status -join " / "
+    MacAddress = $adapter.MacAddress -join " / "
     LinkSpeed = $adapter.LinkSpeed -join " "
 
     }
