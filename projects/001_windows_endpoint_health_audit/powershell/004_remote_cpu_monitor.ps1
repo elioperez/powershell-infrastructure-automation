@@ -52,6 +52,6 @@ Invoke-Command -Session $Session -ScriptBlock {
 # Clean up the remote session.
 # Limpia la sesión remota.
     if ($Session) {
-        Write-Host "===== Clean up the remote session ====="
-        Remove-PSSession $Session
+        Write-Host "===== Cleaning up the remote session ====="
+        Remove-PSSession $Session -Verbose
 }
