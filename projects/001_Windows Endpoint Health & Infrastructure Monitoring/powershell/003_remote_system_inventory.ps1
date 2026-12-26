@@ -24,13 +24,17 @@ Invoke-Command -Session $Session -ScriptBlock {
     [PSCustomObject]@{
         Hostname = $env:COMPUTERNAME
         OperatingSystem = $OS.Caption
+        OSVersion = $OS.Version
+        BuildNumber = $OS.BuildNumber
+        Manufacturer = $Computer.Manufacturer
+        Model = $Computer.Model
         CPU = $CPU.Name
-        FreeDisk = [System.Math]::Round($Disk.FreeSpace / 1GB, 2)
-        TotalRAMGB = [System.Math]::Round($OS.TotalVirtualMemorySize / 1MB, 2)
+        FreeDisk_GB = [System.Math]::Round($Disk.FreeSpace / 1GB, 2)
+        TotalRAM_GB = [System.Math]::Round($OS.TotalVirtualMemorySize / 1MB, 2)
         LastBoot = $OS.LastBootUpTime
     }
 
 }
 
 # Close Session
-Remove-PSSession  $Session
+Remove-PSSession  $Session -Verbose
