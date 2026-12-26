@@ -25,9 +25,8 @@ Invoke-Command -Session $Session -ScriptBlock {
         Hostname = $env:COMPUTERNAME
         OperatingSystem = $OS.Caption
         CPU = $CPU.Name
-        FreeDisk = [System.Math]::Round($Disk.FreeSpace / 1GB, 
-        2)
-        TotalRAMGB = [System.Math]::Round($OS.TotalVirtualMemorySize / 1MB, 2 )
+        FreeDisk = [System.Math]::Round($Disk.FreeSpace / 1GB, 2)
+        TotalRAMGB = [System.Math]::Round($OS.TotalVirtualMemorySize / 1MB, 2)
         LastBoot = $OS.LastBootUpTime
     }
 
