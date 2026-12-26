@@ -1,4 +1,4 @@
-## SCRIPT 004 — REMOTE CPU MONITOR  --> (Infrastructure Automation: checks CPU on a remote Windows computers.)
+## SCRIPT 004 — REMOTE CPU MONITOR  -->  MONITOR: (Infrastructure Automation: checks CPU on a remote Windows computers.)
 
 # Define the remote Windows target.
 # Define el equipo Windows remoto.
@@ -48,6 +48,13 @@ Invoke-Command -Session $Session -ScriptBlock {
     if ($Session) {
         Remove-PSSession $Session
     }
+
+# Clean up the remote session.
+# Limpia la sesión remota.
+    if ($Session) {
+        Write-Host "===== Cleaning up the remote session ====="
+        Remove-PSSession $Session -Verbose
+}
 
 # Clean up the remote session.
 # Limpia la sesión remota.
